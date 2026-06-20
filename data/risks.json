@@ -1,0 +1,109 @@
+{
+  "matrix": [
+    {
+      "segment": "灵巧手传动方案",
+      "routes": "丝杠 / 腱绳 / 链条",
+      "convergence": "未收敛",
+      "risk_level": "高",
+      "rationale": "三种方案物理特性各有优劣，最终收敛方向取决于应用场景(工业重精度→丝杠概率大；服务重灵活→腱绳概率大)"
+    },
+    {
+      "segment": "具身大模型架构",
+      "routes": "分层式VLA / 端到端VLA / WAM",
+      "convergence": "未收敛",
+      "risk_level": "高",
+      "rationale": "分层式当前占优(可分别优化+可解释)，端到端Scaling潜力更大(参考自动驾驶演进)"
+    },
+    {
+      "segment": "减速器类型",
+      "routes": "谐波 / 行星 / RV / 摆线针轮",
+      "convergence": "未收敛",
+      "risk_level": "高",
+      "rationale": "各家OEM混用不同方案，无单一方案胜出"
+    },
+    {
+      "segment": "丝杠类型",
+      "routes": "行星滚柱 / 滚珠 / 梯形",
+      "convergence": "未收敛",
+      "risk_level": "高",
+      "rationale": "连基础类型选择都在竞争(特斯拉用行星滚柱，部分国产用滚珠降低成本)"
+    },
+    {
+      "segment": "丝杠加工工艺",
+      "routes": "冷锻(滚压) / 磨削 / 车削",
+      "convergence": "趋向冷锻",
+      "risk_level": "中",
+      "rationale": "冷锻效率提高近10倍/成本降30-50%/精度达C3，产业共识明确"
+    },
+    {
+      "segment": "电子皮肤方案",
+      "routes": "压阻 / 电容 / 压电 / 光学 / 摩擦电 / 电磁",
+      "convergence": "趋向压阻",
+      "risk_level": "中",
+      "rationale": "压阻式产业化优势最突出(耐过载/易量产/性价比高)，多模态叠加是大趋势"
+    },
+    {
+      "segment": "电机类型",
+      "routes": "无框力矩(主流) / 轴向磁通(远期大关节)",
+      "convergence": "已收敛",
+      "risk_level": "低",
+      "rationale": "各自定位清晰，无框力矩是关节主流，轴向磁通仅用于大关节爆发力需求(非替代关系)"
+    },
+    {
+      "segment": "PEEK材料",
+      "routes": "PEEK不可替代",
+      "convergence": "已收敛",
+      "risk_level": "极低",
+      "rationale": "轻量化刚需，PAEK家族中综合性能最优，无论何种机器人构型都需要结构轻量化"
+    },
+    {
+      "segment": "六维力传感器",
+      "routes": "物理原理唯一",
+      "convergence": "已收敛",
+      "risk_level": "极低",
+      "rationale": "物理原理不可替代(任何需要力反馈的关节都需要)，壁垒在制造工艺和标定，不在技术路线"
+    },
+    {
+      "segment": "稀土永磁供应",
+      "routes": "钕铁硼/钐钴",
+      "convergence": "已收敛",
+      "risk_level": "中",
+      "rationale": "中国主导全球稀土供应链(60%+)，但地缘政治可能影响出口管制；钕铁硼是电机核心材料"
+    },
+    {
+      "segment": "电池/能源系统",
+      "routes": "锂电池/固态电池",
+      "convergence": "未收敛",
+      "risk_level": "中",
+      "rationale": "当前锂电池续航无法满足全天候工业运行，固态电池突破是机器人实用化的关键(机器人大讲堂将其列为'最易被忽视的瓶颈')"
+    },
+    {
+      "segment": "监管与安全标准",
+      "routes": "各国独立立法",
+      "convergence": "未收敛",
+      "risk_level": "中",
+      "rationale": "人形机器人安全标准(电气/机械/AI伦理)尚未建立国际统一框架；中国标准体系(2026版)是全球首批"
+    },
+    {
+      "segment": "关税与地缘政治",
+      "routes": "中美/中欧贸易摩擦",
+      "convergence": "不适用",
+      "risk_level": "高",
+      "rationale": "美国对华技术出口管制(芯片/设备)可能延伸至机器人核心零部件；特斯拉要求供应商具备海外产能"
+    },
+    {
+      "segment": "市场采纳速度",
+      "routes": "工厂ROI验证",
+      "convergence": "不适用",
+      "risk_level": "中",
+      "rationale": "当前工业场景仅占出货9.2%，单台ROI周期超5年——如果首批工厂部署无法验证ROI<3年，全行业需求预期需大幅下调"
+    },
+    {
+      "segment": "融资环境变化",
+      "routes": "一级/二级市场",
+      "convergence": "不适用",
+      "risk_level": "中",
+      "rationale": "2025Q1-2026Q1融资370亿(+221%)节奏如不可持续，大量尚未盈利的机器人企业面临现金流压力"
+    }
+  ]
+}

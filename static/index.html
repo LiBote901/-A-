@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大A人形机器人投研看板</title>
+<link rel="stylesheet" href="/css/dashboard.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <!-- TOP BAR -->
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">A</span>
+      <h1>大A人形机器人投研看板</h1>
+    </div>
+    <nav id="tabs">
+      <button class="tab active" data-tab="chain">产业链</button>
+      <button class="tab" data-tab="stocks">个股对标</button>
+      <button class="tab" data-tab="valuation">估值全景</button>
+      <button class="tab" data-tab="signals">拐点信号</button>
+      <button class="tab" data-tab="methodology">方法论</button>
+    </nav>
+    <div class="meta">
+      <span class="update">数据更新: 2026-06-20</span>
+      <span class="count">研报: 293份</span>
+    </div>
+  </header>
+
+  <!-- MAIN LAYOUT -->
+  <div id="main">
+    <!-- LEFT: 产业链层级树 -->
+    <aside id="sidebar">
+      <h3>产业链层级</h3>
+      <div id="layer-tree"></div>
+    </aside>
+
+    <!-- CENTER: 内容区 -->
+    <main id="content">
+      <div id="content-header">
+        <div id="filter-bar"></div>
+      </div>
+      <div id="content-body"></div>
+    </main>
+
+    <!-- RIGHT: 详情面板 -->
+    <aside id="detail-panel" class="hidden">
+      <div id="detail-header">
+        <h2 id="detail-name"></h2>
+        <button id="detail-close" title="关闭">&times;</button>
+      </div>
+      <div id="detail-body"></div>
+    </aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>数据来源：293份券商研报 (2025.07-2026.06)</span>
+    <span>|</span>
+    <span>方法论：serenity-skill 体系</span>
+    <span>|</span>
+    <span>仅供参考 · 投资决策由投资者自行判断</span>
+  </footer>
+
+  <script src="/js/chain.js"></script>
+  <script src="/js/stocks.js"></script>
+  <script src="/js/signals.js"></script>
+  <script src="/js/valuation.js"></script>
+  <script src="/js/methodology.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

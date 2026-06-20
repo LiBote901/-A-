@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/live_cache.json
+.DS_Store
